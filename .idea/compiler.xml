@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="miles-common" />
+        <module name="miles-order-api" />
+        <module name="miles-order-application" />
+        <module name="miles-order-adapter" />
+        <module name="miles-order-domain" />
+        <module name="miles-business" />
+        <module name="miles-gateway" />
+        <module name="miles-order-infrastructure" />
+        <module name="miles-order-start" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>
